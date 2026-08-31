@@ -3,6 +3,8 @@ import time
 import subprocess
 import json
 
+import utils.transport
+import utils.session
 users_issues = {
     "queenmagajiya": [940, 939, 938, 937],
     "zakkiyyat": [920, 919, 918, 917],

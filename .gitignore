@@ -14,8 +14,6 @@ coverage/
 *.db-journal
 
 # environment files
-.env
-.env.*
 !.env.example
 !.env.test
 
@@ -33,3 +31,7 @@ scripts/local/
 # temporary files
 tmp/
 temp/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
